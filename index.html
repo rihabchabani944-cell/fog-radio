@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0a09" />
+  <title>fog-radio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="fog" aria-hidden="true"></canvas>
+  <div id="grain" aria-hidden="true"></div>
+  <div id="vignette" aria-hidden="true"></div>
+
+  <main id="stage">
+    <div id="frequency" aria-live="polite">— MHz</div>
+    <div id="message" aria-live="polite"></div>
+    <div id="hint">tune the radio</div>
+  </main>
+
+  <footer id="controls">
+    <button id="mute" type="button" aria-pressed="false">◉ audio</button>
+    <input
+      id="dial"
+      type="range"
+      min="875"
+      max="1080"
+      value="990"
+      step="1"
+      aria-label="radio frequency"
+    />
+    <button id="power" type="button" aria-pressed="false">power</button>
+  </footer>
+
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
